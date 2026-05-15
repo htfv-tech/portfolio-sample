@@ -223,6 +223,13 @@ img {
 
 /* WORKS (works.html)
 ------------------------------- */
+.sidebar {
+    position: sticky;
+
+    top: 20px;
+
+    height: fit-content;
+}
 .grid {
     display: grid;
     gap: 2rem;
